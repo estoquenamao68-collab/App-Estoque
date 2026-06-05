@@ -1,0 +1,140 @@
+import { StyleSheet } from "react-native";
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#2E632E",
+  },
+  scrollContent: {
+    padding: 20,
+    paddingBottom: 100,
+  },
+  header: {
+    marginBottom: 20,
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "flex-start",
+  },
+  headerText: {
+    flex: 1,
+    minWidth: 0,
+    paddingRight: 10,
+  },
+  greeting: {
+    color: "#FFFFFF",
+    fontSize: 28,
+    fontWeight: "bold",
+    marginBottom: 4,
+    flexWrap: "wrap",
+  },
+  subGreeting: {
+    color: "#ffffff",
+    fontSize: 16,
+  },
+  logoContainer: {
+    alignItems: "center",
+    marginBottom: 30,
+  },
+  logoPlaceholder: {
+    width: 180,
+    height: 180,
+    backgroundColor: "#ffffff",
+    borderRadius: 100,
+    justifyContent: "center",
+    alignItems: "center",
+    overflow: "hidden",
+    padding: 0,
+    borderWidth: 10,
+    borderColor: "#213555",
+  },
+  logoImage: {
+    width: "102%",
+    height: "108%",
+    resizeMode: "contain",
+    backgroundColor: "transparent",
+  },
+  statsContainer: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    justifyContent: "space-between",
+    marginBottom: 30,
+  },
+  statCard: {
+    backgroundColor: "#4CAF50",
+    borderRadius: 16,
+    padding: 18,
+    flexBasis: "30%",
+    minHeight: 140,
+    marginHorizontal: 4,
+    marginBottom: 12,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  statCardSecondary: {
+    backgroundColor: "#213555",
+  },
+  statCardTertiary: {
+    backgroundColor: "#F7931E",
+  },
+  statValue: {
+    color: "#ffffff",
+    fontSize: 32,
+    fontWeight: "bold",
+  },
+  statLabel: {
+    color: "#ffffff",
+    fontSize: 14,
+    marginTop: 14,
+    textAlign: "center",
+  },
+  sectionTitle: {
+    color: "#FFFFFF",
+    fontSize: 20,
+    fontWeight: "bold",
+    marginBottom: 15,
+  },
+  actionsRow: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    justifyContent: "space-between",
+    marginBottom: 15,
+  },
+  actionCard: {
+    backgroundColor: "#213555",
+    borderRadius: 16,
+    padding: 18,
+    flexBasis: "48%",
+    minHeight: 140,
+    marginBottom: 12,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  actionTitle: {
+    color: "#ffffff",
+    fontSize: 16,
+    fontWeight: "bold",
+  },
+  actionSub: {
+    color: "#ffffff",
+    fontSize: 12,
+    marginTop: 5,
+  },
+  sectionSmall: {
+    color: "#ffffff",
+    fontSize: 14,
+    textAlign: "center",
+    marginTop: 20,
+  },
+  logoutButton: {
+    backgroundColor: "#FF5A5F",
+    paddingVertical: 8,
+    paddingHorizontal: 14,
+    borderRadius: 10,
+    alignSelf: "flex-start",
+    marginTop: 6,
+  },
+  logoutText: {
+    color: "#ffffff",
+    fontWeight: "700",
+  },
+});
